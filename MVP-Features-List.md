@@ -20,7 +20,6 @@ Minimum Viable Product Feature List
 
 ### 4. Quests (Tasks)
 * Logged in users can create Quests
-* Subtasks calculate into Completion Rate
 * Logged in users can complete Quests
 * Logged in users can level up for doing their Quests
 
@@ -30,4 +29,8 @@ Minimum Viable Product Feature List
 
 ### 6. XP (List Summary)
 
-### 7. Search
+### 7. Search (Search)
+
+### Bonus 1. Sidequests (Subtasks)
+    * Subtasks calculate into Completion Rate
+### Bonus 2. Autocomplete (Autocomplete)

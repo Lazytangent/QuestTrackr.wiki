@@ -22,14 +22,20 @@ Minimum Viable Product Feature List
 * Logged in users can create Quests
 * Logged in users can complete Quests
 * Logged in users can level up for doing their Quests
+* Logged in users can delete Quests.
 
 ### 5. Categories (Lists)
 * Logged in users can create their own Categories
-* 
+* Logged in users can move a quest to another Category
+* Logged in users can delete Categories.
+* Logged in users can see all of their own Categories.
 
 ### 6. XP (List Summary)
+* Users will be able to see a summary of all quests completed.
+* Users will be able to see their experience points total.
 
 ### 7. Search (Search)
+* Users will be able to see Quests based off search parameters.
 
 ### Bonus 1. Sidequests (Subtasks)
     * Subtasks calculate into Completion Rate

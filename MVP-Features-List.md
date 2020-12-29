@@ -2,7 +2,11 @@ Minimum Viable Product Feature List
 ***
 ### 1. Hosting on Heroku
 * Hosted on a server that doesn't go to sleep.
-### 2. Production style README
+### 2. New account creation, login, and guest/demo login
+* Users can sign up, sign in, and log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in. (Create and complete quests.)
+### 3. Production style README
 * Brief explanation of what the app is and does
 * How to start development environment
 * Technologies used

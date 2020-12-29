@@ -15,3 +15,8 @@ Minimum Viable Product Feature List
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
+### 4. Quests
+* Logged in users can create Quests
+* Subtasks calculate into Completion Rate
+* Logged in users can complete Quests
+* Logged in users can level up for doing their Quests

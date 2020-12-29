@@ -8,6 +8,10 @@ This is a group project done by Clinton Hill, Jamie Zrust, Mark Valdez, and Pete
 
 ## [[Database Schema]]
 
+## [[API Documentation]]
+
+## [[Frontend Routes]]
+
 ## [[Code Style Guide]]
 
 ## [[Visual Style Guide]]

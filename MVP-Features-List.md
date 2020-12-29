@@ -1,5 +1,3 @@
-## MVP Feature List
-***
 Minimum Viable Product Feature List
 ***
 ### 1. Hosting on Heroku

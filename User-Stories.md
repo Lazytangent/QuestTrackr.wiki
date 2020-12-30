@@ -17,6 +17,8 @@
 * What happens if the user enters the wrong password confirmation?
     * 
 
+### Acceptance Criteria
+
 ## Login
 ### As an unauthorized user, I want to be able to log in to my account, so that I can access my information on QuestTrackr.
 ### Questions
@@ -38,5 +40,6 @@
 * Should logging in use session-based or use token-based authentication?
     * We will use token-based auth for now
 
+### Acceptance Criteria
 
 

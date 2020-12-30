@@ -5,6 +5,8 @@
 
 - [What is QuestTrackr?](https://github.com/Lazytangent/QuestTrackr/wiki#what-is-questtrackr)
 
+<details close>
+
 <details open>
 <summary><b>[[MVP Features List]]</b></summary>
 

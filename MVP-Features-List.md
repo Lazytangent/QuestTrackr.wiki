@@ -38,5 +38,5 @@
 * Users will be able to see Quests based off search parameters.
 
 ### Bonus 1. Sidequests (Subtasks)
-    * Subtasks calculate into Completion Rate
+* Subtasks calculate into Completion Rate
 ### Bonus 2. Autocomplete (Autocomplete)

@@ -1,7 +1,11 @@
 ## Documentation
 
-[[Home]]
-* What is QuestTrackr?
+<details open>
+<summary><b><a href='https://github.com/Lazytangent/QuestTrackr/wiki'>Home</a></b></summary>
 
-[[MVP Features List]]
-1. [Hosting on Heroku](https://github.com/Lazytangent/QuestTrackr/wiki/MVP-Features-List#1-hosting-on-heroku)
+- [What is QuestTrackr?](https://github.com/Lazytangent/QuestTrackr/wiki#what-is-questtrackr)
+
+<details open>
+<summary><b>MVP Features List</b></summary>
+
+1. [Hosting on Heroku](https:)

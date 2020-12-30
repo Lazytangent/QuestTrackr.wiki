@@ -13,9 +13,9 @@
 * Will we allow OAuth authentication via a third party?
     * No
 * What happens if the user with the username or email already exists?
-    * 
+    * [Placeholder]
 * What happens if the user enters the wrong password confirmation?
-    * 
+    * [Placeholder]
 
 ### Acceptance Criteria
 

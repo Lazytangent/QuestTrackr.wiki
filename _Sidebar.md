@@ -20,23 +20,32 @@
 8. [Bonus 1: Sidequests](https://github.com/Lazytangent/QuestTrackr/wiki/MVP-Features-List#bonus-1-sidequests-subtasks)
 9. [Bonus 2: Autocomplete](https://github.com/Lazytangent/QuestTrackr/wiki/MVP-Features-List#bonus-2-autocomplete-autocomplete)
 
+</details>
+
 <details open>
 <summary><b>[[User Stories]]</b></summary>
 
 - [Register](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#register)
 - [Login](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#login)
 
+</details>
+
 <details open>
 <summary><b>[[Database Schema]]</b></summary>
+</details>
 
 <details open>
 <summary><b>[[API Documentation]]</b></summary>
+</details>
 
 <details open>
 <summary><b>[[Frontend Routes]]</b></summary>
+</details>
 
 <!-- <details open> -->
 <!-- <summary><b>[[Code Style Guide]]</b></summary> -->
+<!-- </details> -->
 
 <!-- <details open> -->
 <!-- <summary><b>[[Visual Style Guide]]</b></summary> -->
+<!-- </details> -->

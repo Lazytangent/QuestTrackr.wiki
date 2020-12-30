@@ -1,5 +1,6 @@
 ## Register
 ### As an unauthorized user, I want to be able to create an account, so that I can access my own Quests on QuestTrackr.
+#### Questions
 
 * Will the user enter a username and an email address to signup?
     * An account can be created with a username 
@@ -18,6 +19,7 @@
 
 ## Login
 ### As an unauthorized user, I want to be able to log in to my account, so that I can access my information on QuestTrackr.
+#### Questions
 
 * Will the user use a username or email address to log in?
     * User will login via username and password

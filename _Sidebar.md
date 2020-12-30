@@ -33,8 +33,8 @@
 <details open>
 <summary><b>[[Frontend Routes]]</b></summary>
 
-<details open>
-<summary><b>[[Code Style Guide]]</b></summary>
+<!-- <details open> -->
+<!-- <summary><b>[[Code Style Guide]]</b></summary> -->
 
-<details open>
-<summary><b>[[Visual Style Guide]]</b></summary>
+<!-- <details open> -->
+<!-- <summary><b>[[Visual Style Guide]]</b></summary> -->

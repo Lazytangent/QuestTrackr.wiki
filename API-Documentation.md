@@ -1,1 +1,1 @@
-API Documentation stuff
+The QuestTrackr API is organized around ReST. Our API has predicatable resource oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and verbs.

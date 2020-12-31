@@ -33,7 +33,13 @@
 <details open>
 <summary><b>[[Database Schema]]</b></summary>
 
-- [Users](#users)
+- [Users](https://github.com/Lazytangent/QuestTrackr/wiki/Database-Schema#users)
+- [Categories](https://github.com/Lazytangent/QuestTrackr/wiki/Database-Schema#categories)
+- [Quests](https://github.com/Lazytangent/QuestTrackr/wiki/Database-Schema#quests)
+- [SubQuests](https://github.com/Lazytangent/QuestTrackr/wiki/Database-Schema#subquests)
+- [Users_Quests](https://github.com/Lazytangent/QuestTrackr/wiki/Database-Schema#users_quests)
+- [Quests_Categories](https://github.com/Lazytangent/QuestTrackr/wiki/Database-Schema#quests_categories)
+- [Quests_SubQuests](https://github.com/Lazytangent/QuestTrackr/wiki/Database-Schema#quests_subquests)
 
 </details>
 

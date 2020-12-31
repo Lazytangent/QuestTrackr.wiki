@@ -127,9 +127,29 @@
 
 ## Create a Quest
 ### As a logged in user, I want to be able to make a quest, so that I can keep track of the quests I want to do.
-<!-- ### Questions -->
+### Questions
 
-<!-- ### Acceptance Criteria -->
+* How will a logged in user create a quest?
+    * A logged-in user will be able to go to the `/quests/new` route to create a quest
+* What will a logged in user see at the `/quests/new` route?
+    * A logged-in user will see a form that requires the following fields:
+        * Name
+        * Description
+        * Start Date
+        * Deadline
+        * XP Value
+        * Whether or not the quest is a Raid or Solo
+* How will the user submit the new quest?
+    * The user will click on a `Create Quest` button on the `/quests/new` route
+
+### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I am on any page
+    * **Then** I should be able to click a link that directs me to the `/quests/new` route to make a new quest
+2. **Given** that I am a logged in user
+    * **When** I am on the `/quests/new` route
+    * **Then** I should be able to submit a new quest by filling out the required fields and clicking the `Create Quest` button
 
 ## Delete a Quest
 ### As a logged in user, I want to be able to delete my quests, so that I can remove any quests I no longer want to do.

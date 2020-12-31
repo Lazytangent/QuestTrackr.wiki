@@ -98,39 +98,39 @@
 * Where should the user be redirected after login?
     *
 
-### Acceptance Criteria
+<!-- ### Acceptance Criteria -->
 
 ## See all Quests
-### As a logged in user, I want to be able to see all of my quests, so that I can know what to do next.
-### Questions
+### As a logged in user, I want to be able to see all of my quests, so that I can know what I can do next.
+<!-- ### Questions -->
 
-### Acceptance Criteria
+<!-- ### Acceptance Criteria -->
 
 ## Create a Quest
-###
-### Questions
+### As a logged in user, I want to be able to make a quest, so that I can keep track of the quests I want to do.
+<!-- ### Questions -->
 
-### Acceptance Criteria
+<!-- ### Acceptance Criteria -->
 
 ## Delete a Quest
-###
-### Questions
+### As a logged in user, I want to be able to delete my quests, so that I can remove any quests I no longer want to do.
+<!-- ### Questions -->
 
-### Acceptance Criteria
+<!-- ### Acceptance Criteria -->
 ## Mark a Quest as Completed
-###
-### Questions
+### As a logged in user, I want to be able to mark a quest as completed if I have completed all the subquests for it (if any exist), so that I know which quests are done and I can get the XP points.
+<!-- ### Questions -->
 
-### Acceptance Criteria
+<!-- ### Acceptance Criteria -->
 
 ## See people signed up for a Quest
-###
-### Questions
+### As a logged in user, I want to be able to see who else is doing
+<!-- ### Questions -->
 
-### Acceptance Criteria
+<!-- ### Acceptance Criteria -->
 
 ## See User's Quest
-###
-### Questions
+### As a logged in user, I want to be able to see the quests that I have signed up for on my page, so that I can keep track of the quests I want to do.
+<!-- ### Questions -->
 
-### Acceptance Criteria
+<!-- ### Acceptance Criteria -->

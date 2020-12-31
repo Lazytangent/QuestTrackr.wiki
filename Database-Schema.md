@@ -7,7 +7,7 @@ Column Name | Data Type | Details
 `id` | integer | not null, primary key
 `username` | string | not null, unique
 `hashedPassword` | binary string | not null
-`email` | string | not null, unique
+`email` | string | unique
 `totalXp` | integer | not null, default=0
 
 * Sequelize `belongsToMany` `Quests` through `Users_Quests` as `UsersQuests` association

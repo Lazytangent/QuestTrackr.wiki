@@ -3,7 +3,7 @@
 ### Questions
 
 * Will the user enter a username and an email address to signup?
-    * An account can be created with a username 
+    * An account can be created with a username
 * Will we confirm their password during signup?
     * Yes
 * What routes should we use for signup?
@@ -13,11 +13,23 @@
 * Will we allow OAuth authentication via a third party?
     * No
 * What happens if the user with the username or email already exists?
-    * [Placeholder]
+    * We redirect them back to the `/register` page and let them know
 * What happens if the user enters the wrong password confirmation?
-    * [Placeholder]
+    * We redirect them back to the `/register` page and let them know
 
 ### Acceptance Criteria
+1. **Given** that I'm a user who has not signed up yet and
+    * **When** I'm on the `/register` route
+    * **Then** there will be a signup form with an email, username, and password field and a "Register" button to submit the form.
+2. **When** I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Register" button
+    * **Then** at the top of the form, I will see a red message `User with that email or username already exists.`
+3. **When** I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Register" button
+    * **Then** at the top of the form, I will see a red message `Password must be at least 6 characters long.`
+4. **When** I try to fill out the form with a valid email, username, and password and press Enter or press the "Register" button
+    * **Then** I will be redirected to the "Make a Quest" page at the `/quests/new`
+5. **Given** that I am a user that just signed up
+    * **When** I refresh the homepage at the `/` route
+    * **Then** I will still be logged in
 
 ## Login
 ### As an unauthorized user, I want to be able to log in to my account, so that I can access my information on QuestTrackr.
@@ -41,5 +53,84 @@
     * We will use token-based auth for now
 
 ### Acceptance Criteria
+1. **Given** that I'm a logged-out user and
+    * **When** I'm on the `/login` route
+    * **Then** there will be a login form with a username and password field and a "Login" button to submit the form.
+2. **When** I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
+    * **Then** at the top of the form, I will see a red message `Invalid Login :( please try again.`
+3. **When** I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
+    * **Then** at the top of the form, I will see a red message `Invalid Login :( please try again.`
+4. **When** I try to fill out the form with a valid email and password and press Enter to press the "Login" button
+    * **Then** I will be redirected to the user's homepage at the `/users/:id` route.
+5. **Given** that I am a logged-in user
+    * **When** I refresh the homepage at the `/` route
+    * **Then** I will still be logged in
+6. **Given** that I am a logged-out user
+    * **When** I try to navigate to the homepage at the `/` route
+    * **Then** I will be redirected to the `/login` route
 
+## Logout
+### As an authorized user, I want to be able to log out of my account, so that I can hide my account information to the rest of the users on this device.
+### Questions
 
+* What happens when the user logs out?
+    * User will be redirected to the `/login` page with a message at the top telling them the log out was successful.
+* How will the user log out?
+    * User will click the `Log out` button to log out
+
+### Acceptance Criteria
+
+1. **Given** that I'm a logged-in user and
+    * **When** I'm on any route
+    * **Then** I should be able to log out of my account
+2. **Given** that I'm a logged-in user and
+    * **When** I click the `Log out` button
+    * **Then** the server will redirect to the `/login` route
+
+## Demo User
+### As a prospective user who just wants to demo QuestTrackr, I want to be able to try out the site with a demo user login via a single click on the login and signup form, so that I can access QuestTrackr without having to go through the trouble of creating a new account.
+### Questions
+
+* Will the user enter a username or an email address to login?
+    * User will login via username 'demo' and password 'password'
+* What routes should we use for login?
+    * User will login via `/login` route
+* Where should the user be redirected after login?
+    *
+
+### Acceptance Criteria
+
+## See all Quests
+### As a logged in user, I want to be able to see all of my quests, so that I can know what to do next.
+### Questions
+
+### Acceptance Criteria
+
+## Create a Quest
+###
+### Questions
+
+### Acceptance Criteria
+
+## Delete a Quest
+###
+### Questions
+
+### Acceptance Criteria
+## Mark a Quest as Completed
+###
+### Questions
+
+### Acceptance Criteria
+
+## See people signed up for a Quest
+###
+### Questions
+
+### Acceptance Criteria
+
+## See User's Quest
+###
+### Questions
+
+### Acceptance Criteria

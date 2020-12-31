@@ -32,6 +32,9 @@
 
 <details open>
 <summary><b>[[Database Schema]]</b></summary>
+
+- [Users](#users)
+
 </details>
 
 <details open>

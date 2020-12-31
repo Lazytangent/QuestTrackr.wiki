@@ -5,7 +5,7 @@ Schema for PostgreSQL using Sequelize ORM
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
-`username` | string | unique, not null
+`username` | string | not null, unique
 `hashedPassword` | binary string | not null
 `email` | string | not null, unique
 `totalXp` | integer | not null, default=0

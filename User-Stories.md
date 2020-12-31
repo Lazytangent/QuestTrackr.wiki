@@ -153,18 +153,48 @@
 
 ## Delete a Quest
 ### As a logged in user, I want to be able to delete my quests, so that I can remove any quests I no longer want to do.
-<!-- ### Questions -->
+### Questions
 
-<!-- ### Acceptance Criteria -->
+* How will a user delete their quests?
+    * Users will see a `Delete Quest` button on each of the quests they have made
+* Which quests can a user delete?
+    * Users will only be able to delete the quests they have created.
+
+### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I am on any page that shows some number of quests created by me
+    * **Then** I should be able to see `Delete Quest` buttons on the quests that I created
+2. **Given** that I am a logged in user
+    * **When** I click on a `Delete Quest`
+    * **Then** I should see a popup asking me to confirm the deletion of the quest
+3. **Given** that I am a logged in user and I have clicked on a `Delete Quest` button
+    * **When** I click on the `Confirm` button
+    * **Then** the quest I have choosen should get deleted
+
 ## Mark a Quest as Completed
 ### As a logged in user, I want to be able to mark a quest as completed if I have completed all the subquests for it (if any exist), so that I know which quests are done and I can get the XP points.
-<!-- ### Questions -->
+### Questions
 
-<!-- ### Acceptance Criteria -->
+* How will a logged in user mark a quest they have signed up for as completed?
+    * The user will be able to click on a `Mark Completed` button
+* What happens after the user clicks on the `Mark Completed` button
+    * If all the steps are completed, then the quest's status will update to have a `Completed Date` and the user will gain the amount of XP points that was registered with the quest at the time of its creation.
+
+### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I click on the `Mark Completed` button on one of my quests and I have completed the requirements for it
+    * **Then** the Quest should update to show that it is completed and my XP should increase by the appropriate amount
+2. **Given** that I am a logged in user
+    * **When** I click on the `Mark Completed` button on one of my quests and I have not completed the requirements for it
+    * **Then** the Quests should not update and I should see a message that lets me know that I have not completed the requirements for the quest
 
 ## See people signed up for a Quest
 ### As a logged in user, I want to be able to see who else is doing
-<!-- ### Questions -->
+### Questions
+
+* 
 
 <!-- ### Acceptance Criteria -->
 
@@ -173,16 +203,6 @@
 <!-- ### Questions -->
 
 <!-- ### Acceptance Criteria -->
-
-## See Categories
-###
-
-## Create a Category
-###
-
-## Delete a Category
-
-## See User's Categories
 
 ## See User's XP Status
 

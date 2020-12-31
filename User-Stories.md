@@ -96,15 +96,34 @@
 * What routes should we use for login?
     * User will login via `/login` route
 * Where should the user be redirected after login?
-    *
+    * User will be redirected to `/users/:id`
 
-<!-- ### Acceptance Criteria -->
+### Acceptance Criteria
+
+1. **Given** that I am a logged-out user
+    * **When** I'm on the `/login` or `/register` routes
+    * **Then** there will be a button that will let me login as a demo user
+2. **Given** that I am logged in as the demo user
+    * **When** I refresh any page
+    * **Then** I should still be logged in
 
 ## See all Quests
-### As a logged in user, I want to be able to see all of my quests, so that I can know what I can do next.
-<!-- ### Questions -->
+### As a logged in user, I want to be able to see all of the quests, so that I can know what I can do next.
+### Questions
 
-<!-- ### Acceptance Criteria -->
+* What quests will a logged in user be able to see on the homepage `/`?
+    * A logged-in user will be able to see all the quests anyone has made that are still incomplete.
+* How will a user narrow down the quests shown on the homepage?
+    * The logged-in user will be able to select a Category from a dropdown to filter results
+
+### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I am on the homepage `/`
+    * **Then** I should see all the quests that fit into the category selected (defaults to `incomplete`)
+2. **Given** that I am a logged in user
+    * **When** I am on the homepage `/`
+    * **Then** I should be able to choose a Category to narrow the results with a dropdown menu
 
 ## Create a Quest
 ### As a logged in user, I want to be able to make a quest, so that I can keep track of the quests I want to do.
@@ -134,3 +153,17 @@
 <!-- ### Questions -->
 
 <!-- ### Acceptance Criteria -->
+
+## See Categories
+###
+
+## Create a Category
+###
+
+## Delete a Category
+
+## See User's Categories
+
+## See User's XP Status
+
+## See User's Quest Completion Summary

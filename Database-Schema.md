@@ -1,5 +1,7 @@
 Schema for PostgreSQL using Sequelize ORM
 
+![Schema Image](./database-schema.png)
+
 ## `Users`
 
 Column Name | Data Type | Details

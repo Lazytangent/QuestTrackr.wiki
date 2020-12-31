@@ -10,7 +10,7 @@ Column Name | Data Type | Details
 `email` | string | not null, unique
 `totalXp` | integer | not null, default=0
 
-    * Sequelize `belongsToMany` `Quests` association
+* Sequelize `belongsToMany` `Quests` association
 
 ## `Categories`
 
@@ -20,7 +20,7 @@ Column Name | Data Type | Details
 `tag` | string | unique, not null
 `description` | text | nullable
 
-    * Sequelize `belongsToMany` `Quests` association
+* Sequelize `belongsToMany` `Quests` association
 
 ## `Quests`
 
@@ -35,9 +35,9 @@ Column Name | Data Type | Details
 `xpValue` | integer | not null
 `solo` | boolean | not null, default=true
 
-    * Sequelize `belongsToMany` `Quests` association
-    * Sequelize `belongsToMany` `Users` association
-    * Sequelize `belongsToMany` `SubQuests` association
+* Sequelize `belongsToMany` `Quests` association
+* Sequelize `belongsToMany` `Users` association
+* Sequelize `belongsToMany` `SubQuests` association
 
 ## `SubQuests`
 
@@ -47,4 +47,4 @@ Column Name | Data Type | Details
 `name` | string | not null
 `description` | text | not null
 
-    * Sequelize `belongsToMany` `Quests` association
+* Sequelize `belongsToMany` `Quests` association

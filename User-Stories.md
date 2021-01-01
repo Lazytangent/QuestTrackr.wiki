@@ -191,25 +191,33 @@
     * **Then** the Quests should not update and I should see a message that lets me know that I have not completed the requirements for the quest
 
 ## See people signed up for a Quest
-### As a logged in user, I want to be able to see who else is doing
+### As a logged in user, I want to be able to see who else is doing the Raids that I am in, so that I know who my teammates are.
 ### Questions
 
-* 
-
-<!-- ### Acceptance Criteria -->
+### Acceptance Criteria
 
 ## See User's Quest
 ### As a logged in user, I want to be able to see the quests that I have signed up for on my page, so that I can keep track of the quests I want to do.
-<!-- ### Questions -->
+### Questions
 
-<!-- ### Acceptance Criteria -->
+### Acceptance Criteria
 
 ## See User's XP Status
 ### As a logged in user, I want to be able to see the amount of XP I currently have, so that I know my level and general quest summary.
 ### Questions
 
+### Acceptance Criteria
+
 ## See User's Quest Completion Summary
 ### As a logged in user, I want to be able to see my own quest summary, so that I know how many quests I have completed and how many I have incomplete.
+### Questions
+
+### Acceptance Criteria
+
 
 ## See the Categories
 ### As a logged in user, I want to be able to see all the Categories available to me when I create a quest, so that I know what I can categorize my quests as.
+### Questions
+
+### Acceptance Criteria
+

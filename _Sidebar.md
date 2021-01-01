@@ -27,6 +27,17 @@
 
 - [Register](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#register)
 - [Login](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#login)
+- [Logout](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#logout)
+- [Demo User](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#demo-user)
+- [See All Quests](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#see-all-quests)
+- [Create a Quest](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#create-a-quest)
+- [Delete a Quest](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#delete-a-quest)
+- [Mark a Quest as Completed](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#mark-a-quest-as-completed)
+- [See People Signed up for a Raid](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#see-people-signed-up-for-a-raid)
+- [See User's Quests](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#see-users-quests)
+- [See User's XP Status](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#see-users-xp-status)
+- [See User's Quest Completion Summary](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#see-users-quest-completion-summary)
+- [See the Categories](https://github.com/Lazytangent/QuestTrackr/wiki/User-Stories#see-the-categories)
 
 </details>
 
@@ -45,6 +56,14 @@
 
 <details open>
 <summary><b>[[API Documentation]]</b></summary>
+
+- [Users](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#users)
+    - [Log In](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#log-in)
+    - [Sign Up](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#sign-up)
+    - [Log Out](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#log-out)
+    - [Retrieve Single User](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#retrieve-single-user)
+- [Categories](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#categories)
+    - [Retrieve All Quests](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#retrieve-all-quests)
 </details>
 
 <details open>

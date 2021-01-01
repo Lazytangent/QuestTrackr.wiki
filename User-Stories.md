@@ -107,7 +107,7 @@
     * **When** I refresh any page
     * **Then** I should still be logged in
 
-## See all Quests
+## See All Quests
 ### As a logged in user, I want to be able to see all of the quests, so that I can know what I can do next.
 ### Questions
 
@@ -190,13 +190,13 @@
     * **When** I click on the `Mark Completed` button on one of my quests and I have not completed the requirements for it
     * **Then** the Quests should not update and I should see a message that lets me know that I have not completed the requirements for the quest
 
-## See people signed up for a Quest
+## See People Signed Up for a Raid
 ### As a logged in user, I want to be able to see who else is doing the Raids that I am in, so that I know who my teammates are.
 ### Questions
 
 ### Acceptance Criteria
 
-## See User's Quest
+## See User's Quests
 ### As a logged in user, I want to be able to see the quests that I have signed up for on my page, so that I can keep track of the quests I want to do.
 ### Questions
 

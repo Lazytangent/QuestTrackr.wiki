@@ -25,10 +25,7 @@
 * Logged in users can delete Quests.
 
 ### 5. Categories (Lists)
-* Logged in users can create their own Categories
-* Logged in users can move a quest to another Category
-* Logged in users can delete Categories.
-* Logged in users can see all of their own Categories.
+* Logged in users can see the available Categories
 
 ### 6. XP (List Summary)
 * Users will be able to see a summary of all quests completed.

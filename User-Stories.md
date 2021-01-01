@@ -28,7 +28,7 @@
 4. **When** I try to fill out the form with a valid email, username, and password and press Enter or press the "Register" button
     * **Then** I will be redirected to the "Make a Quest" page at the `/quests/new`
 5. **Given** that I am a user that just signed up
-    * **When** I refresh the homepage at the `/` route
+    * **When** I refresh the homepage at the `/quests` route
     * **Then** I will still be logged in
 
 ## Login
@@ -61,12 +61,12 @@
 3. **When** I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
     * **Then** at the top of the form, I will see a red message `Invalid Login :( please try again.`
 4. **When** I try to fill out the form with a valid email and password and press Enter to press the "Login" button
-    * **Then** I will be redirected to the user's homepage at the `/users/:id` route.
+    * **Then** I will be redirected to the user's page at the `/users/:id` route.
 5. **Given** that I am a logged-in user
-    * **When** I refresh the homepage at the `/` route
+    * **When** I refresh the homepage at the `/quests` route
     * **Then** I will still be logged in
 6. **Given** that I am a logged-out user
-    * **When** I try to navigate to the homepage at the `/` route
+    * **When** I try to navigate to the homepage at the `/quests` route
     * **Then** I will be redirected to the `/login` route
 
 ## Logout
@@ -111,7 +111,7 @@
 ### As a logged in user, I want to be able to see all of the quests, so that I can know what I can do next.
 ### Questions
 
-* What quests will a logged in user be able to see on the homepage `/`?
+* What quests will a logged in user be able to see on the homepage `/quests`?
     * A logged-in user will be able to see all the quests anyone has made that are still incomplete.
 * How will a user narrow down the quests shown on the homepage?
     * The logged-in user will be able to select a Category from a dropdown to filter results
@@ -119,10 +119,10 @@
 ### Acceptance Criteria
 
 1. **Given** that I am a logged in user
-    * **When** I am on the homepage `/`
+    * **When** I am on the homepage `/quests`
     * **Then** I should see all the quests that fit into the category selected (defaults to `incomplete`)
 2. **Given** that I am a logged in user
-    * **When** I am on the homepage `/`
+    * **When** I am on the homepage `/quests`
     * **Then** I should be able to choose a Category to narrow the results with a dropdown menu
 
 ## Create a Quest
@@ -194,30 +194,83 @@
 ### As a logged in user, I want to be able to see who else is doing the Raids that I am in, so that I know who my teammates are.
 ### Questions
 
+* Where will the user be able to see the people on a Raid?
+    * Users will be able to see who has signed up for a Raid on the detail page for that Quest (`/quests/:id`)
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I click on a quest that is labeled a `Solo: false` or `Raid`
+    * **Then** I will see the quest's description page revealing the details of the quest and the people who have also signed up for the Raid, if any
 
 ## See User's Quests
 ### As a logged in user, I want to be able to see the quests that I have signed up for on my page, so that I can keep track of the quests I want to do.
 ### Questions
 
+* What will the user see when on his or her peronal page?
+    * The user will be able to see the quests they have signed up for on their personal page.
+* Will a user be able to go to another user's page and see the other user's quests?
+    * No, a personal page will only display the quests that the page is detailing to the person who owns said page.
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I arrive on my personal page (`/users/:id`)
+    * **Then** I should be able to see all the quests that I have signed up for
+2. **Given** that I am a logged in user
+    * **When** I arrive on someone else's personal page
+    * **Then** I should not be able to see all the quests that they have signed up for
 
 ## See User's XP Status
 ### As a logged in user, I want to be able to see the amount of XP I currently have, so that I know my level and general quest summary.
 ### Questions
 
+* Where will the user be able to see their XP?
+    * The user will be able to see their XP on any page, near the top
+* When will the XP update?
+    * It will update upon completion of a quest, which is done by the user
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I am on any page
+    * **Then** I should be able to see my current XP
+2. **Given** that I am a logged in user
+    * **When** I mark a quest as completed and all the related prerequisites are also completed
+    * **Then** the XP bar should update without redirecting me to a different page
 
 ## See User's Quest Completion Summary
 ### As a logged in user, I want to be able to see my own quest summary, so that I know how many quests I have completed and how many I have incomplete.
 ### Questions
 
+* Where will the user be able to see their quest summary?
+    * The user should be able to see their quest summary on their personal page
+* Will a user be able to see the quest summary of another user?
+    * No, any user will only be able to see their personal quest summary, but not the quest summary of someone else
+
 ### Acceptance Criteria
 
+1. **Given** that I am a logged in user
+    * **When** I am on my personal page
+    * **Then** I should see my quest summary, which details my quest completion rate and the number of quests I have open and have completed
+2. **Given** that I am a logged in user
+    * **When** I am on someone else's personal page
+    * **Then** I should not be able to see their quest summary
 
 ## See the Categories
 ### As a logged in user, I want to be able to see all the Categories available to me when I create a quest, so that I know what I can categorize my quests as.
 ### Questions
 
+* Where will the user be able to see the possible Quest Categories?
+    * The user will be able to peruse the Categories on the home page (`/quests`) as part of the dropdown to filter the results
+    * The user will also be able to see all the Categories when creating a Quest
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I am on the homepage
+    * **Then** I should be able to see a dropdown of all the possible Categories
+2. **Given** that I am a logged in user
+    * **When** I am on the Quest Creation page (`/quests/new`)
+    * **Then** I should be able to see a dropdown of all the possible Categories
 

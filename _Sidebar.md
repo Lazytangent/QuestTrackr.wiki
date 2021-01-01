@@ -68,6 +68,13 @@
 
 <details open>
 <summary><b>[[Frontend Routes]]</b></summary>
+
+- [`/login`](https://github.com/Lazytangent/QuestTrackr/wiki/Frontend-Routes#login)
+- [`/register`](https://github.com/Lazytangent/QuestTrackr/wiki/Frontend-Routes#register)
+- [`/quests`](https://github.com/Lazytangent/QuestTrackr/wiki/Frontend-Routes#quests)
+- [`/quests/:id`](https://github.com/Lazytangent/QuestTrackr/wiki/Frontend-Routes#questsid)
+- [`/users/:id`](https://github.com/Lazytangent/QuestTrackr/wiki/Frontend-Routes#usersid)
+
 </details>
 
 <!-- <details open> -->

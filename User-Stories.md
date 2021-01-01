@@ -205,5 +205,11 @@
 <!-- ### Acceptance Criteria -->
 
 ## See User's XP Status
+### As a logged in user, I want to be able to see the amount of XP I currently have, so that I know my level and general quest summary.
+### Questions
 
 ## See User's Quest Completion Summary
+### As a logged in user, I want to be able to see my own quest summary, so that I know how many quests I have completed and how many I have incomplete.
+
+## See the Categories
+### As a logged in user, I want to be able to see all the Categories available to me when I create a quest, so that I know what I can categorize my quests as.

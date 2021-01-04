@@ -1,6 +1,6 @@
 The QuestTrackr API is organized around ReST. Our API has predicatable resource oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and verbs.
 
-API routes are not user-facing and should only be used by developers. 
+API routes are not user-facing and should only be used by developers.
 
 Resources:
    * Users
@@ -9,7 +9,21 @@ Resources:
 
    ---
 
-# Users
+# `PUT /api/quests/:id`
+
+### Returns
+Returns the details of a given quest after a change has been made
+
+# `GET /api/quests`
+
+### Returns
+Returns a collection of all the quests of a user
+# `GET /api/quests/:id`
+
+### Returns
+Returns the details of a given quest
+
+<!-- # Users
 
 Endpoints for the `Users` resource:
 
@@ -30,12 +44,12 @@ Logs in an existing user
 
 | Parameter | Type | Description | Notes |
 |-----------|------|-------------|-------|
-|`credential`|`string`|`username` of the user logging in |required| 
+|`credential`|`string`|`username` of the user logging in |required|
 |`password`|`string`|`password` of the user logging in|required|
 
 **Returns**
 
-Returns a `current user object` if successful on the create a quest page and sets an HTTP-only auth cookie, and returns an error otherwise. 
+Returns a `current user object` if successful on the create a quest page and sets an HTTP-only auth cookie, and returns an error otherwise.
 
 ---
 
@@ -56,7 +70,7 @@ Creates a new user
 
 **Returns**
 
-Returns a `current user object` if successful on the create a quest page and sets an HTTP-only auth cookie, and returns an error otherwise. 
+Returns a `current user object` if successful on the create a quest page and sets an HTTP-only auth cookie, and returns an error otherwise.
 
 ---
 
@@ -90,7 +104,7 @@ Returns a `user object` if successful, and returns an error otherwise.
 ---
 
 
-# Categories
+<!-- # Categories
 
 Endpoints for the `Quests` resource:
 
@@ -114,5 +128,4 @@ Filters
 | Parameter | Type | Description | Notes |
 |-----------|------|-------------|-------|
 |
-
-
+ -->

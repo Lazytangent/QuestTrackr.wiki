@@ -12,7 +12,7 @@ Column Name | Data Type | Details
 `email` | string | unique
 `totalXp` | integer | not null, default=0
 
-* Sequelize `belongsToMany` `Quests` through `Users_Quests` as `UsersQuests` association
+* Sequelize `belongsToMany` `Quests` through `UserQuests` as `UsersQuests` association
 
 ## `Categories`
 
@@ -22,7 +22,7 @@ Column Name | Data Type | Details
 `tag` | string | unique, not null
 `description` | text | nullable
 
-* Sequelize `belongsToMany` `Quests` through `Quests_Categories` as `CategoriesQuests` association
+* Sequelize `belongsToMany` `Quests` through `QuestCategories` as `CategoriesQuests` association
 
 ## `Quests`
 
@@ -37,9 +37,9 @@ Column Name | Data Type | Details
 `xpValue` | integer | not null
 `solo` | boolean | not null, default=true
 
-* Sequelize `belongsToMany` `Categories` through `Quests_Categories` as `QuestsCategories` association
-* Sequelize `belongsToMany` `Users` through `Users_Quests` as `QuestsUsers` association
-* Sequelize `belongsToMany` `SubQuests` through `Quests_SubQuests` as `QuestsSubQuests` association
+* Sequelize `belongsToMany` `Categories` through `QuestCategories` as `QuestsCategories` association
+* Sequelize `belongsToMany` `Users` through `UserQuests` as `QuestsUsers` association
+* Sequelize `belongsToMany` `SubQuests` through `QuestSubQuests` as `QuestsSubQuests` association
 
 ## `SubQuests`
 
@@ -49,9 +49,9 @@ Column Name | Data Type | Details
 `name` | string | not null
 `description` | text | not null
 
-* Sequelize `belongsToMany` `Quests` through `Quests_SubQuests` as `QuestsSubQuests` association
+* Sequelize `belongsToMany` `Quests` through `QuestSubQuests` as `QuestsSubQuests` association
 
-## `Users_Quests`
+## `UserQuests`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
@@ -64,7 +64,7 @@ Column Name | Data Type | Details
 * Sequelize `belongsTo` `Users` association
 * Sequelize `belongsTo` `Quests` association
 
-## `Quests_Categories`
+## `QuestCategories`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
@@ -77,7 +77,7 @@ Column Name | Data Type | Details
 * Sequelize `belongsTo` `Quests` association
 * Sequelize `belongsTo` `Categories` association
 
-## `Quests_SubQuests`
+## `QuestSubQuests`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------

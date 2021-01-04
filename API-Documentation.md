@@ -2,12 +2,12 @@ The QuestTrackr API is organized around ReST. Our API has predicatable resource 
 
 API routes are not user-facing and should only be used by developers.
 
-Resources:
+<!-- Resources:
    * Users
    * Quests
    * SubQuests
 
-   ---
+   --- -->
 
 # `PUT /api/quests/:id`
 

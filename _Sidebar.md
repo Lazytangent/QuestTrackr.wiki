@@ -57,13 +57,10 @@
 <details open>
 <summary><b>[[API Documentation]]</b></summary>
 
-- [Users](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#users)
-    - [Log In](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#log-in)
-    - [Sign Up](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#sign-up)
-    - [Log Out](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#log-out)
-    - [Retrieve Single User](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#retrieve-single-user)
-- [Categories](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#categories)
-    - [Retrieve All Quests](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#retrieve-all-quests)
+- [`PUT /api/quests/:id`](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#put-apiquestsid)
+- [`GET /api/quests/:category`](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#get-apiquestscategory)
+- [`GET /api/quests/:id`](https://github.com/Lazytangent/QuestTrackr/wiki/API-Documentation#get-apiquestsid)
+
 </details>
 
 <details open>

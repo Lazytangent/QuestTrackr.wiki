@@ -18,7 +18,7 @@ Returns the details of a given quest after a change has been made
 * Fetch call from front-end will update the `isCompleted` status of the quest.
 * Back-end will response with completed quest so that front-end can update current XP on page.
 
-# `GET /api/quests`
+# `GET /api/quests/:category`
 
 ### Returns
 Returns a collection of all the quests of a user

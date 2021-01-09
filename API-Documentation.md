@@ -15,13 +15,13 @@ API routes are not user-facing and should only be used by developers.
 Returns the details of a given quest after a change has been made
 
 ### AJAX
-* Fetch call from front-end will update the `isCompleted` status of the quest.
+* Fetch call from front-end will update the `completedDate` property of the quest.
 * Back-end will response with completed quest so that front-end can update current XP on page.
 
 # `GET /api/quests/:category`
 
 ### Returns
-Returns a collection of all the quests of a user
+Returns a collection of all the quests of a category
 
 ### AJAX
 * Front-end sends category to filter quests.
